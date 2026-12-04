@@ -1,96 +1,208 @@
-<div align="center">
-  
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1000&color=00FFCC&center=true&vCenter=true&width=800&lines=>+INITIATING+SECURE+CONNECTION...;>+ACCESSING+MAINFRAME...+SUBJECT+FOUND;>+HELLO,+I+AM+ATHARVA+KHAMBETE;>+CLOUD+ARCHITECT+%7C+SEC-OPS+%7C+AI+ENGINEER" alt="Typing Animation" />
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atharva Khambete — Applied AI &amp; Cloud Security Engineer</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-alt: #0f172a;
+      --border: #1e293b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem 4rem;
+    }
+    .container { max-width: 920px; margin: 0 auto; }
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+    }
+    header h1 { font-size: 2rem; font-weight: 700; color: #f8fafc; }
+    .subtitle { color: var(--accent); font-weight: 600; margin-top: 0.35rem; }
+    .meta { color: var(--muted); font-size: 0.95rem; margin-top: 0.4rem; }
+    .links { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
+    .links a {
+      color: var(--text);
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      padding: 0.45rem 0.85rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+    .links a:hover { border-color: var(--accent); color: var(--accent); }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem;
+      margin-bottom: 1.75rem;
+    }
+    h2 {
+      font-size: 1.3rem;
+      color: #f8fafc;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.6rem;
+      margin-bottom: 1.1rem;
+    }
+    h3 { font-size: 1.05rem; color: #f1f5f9; margin-bottom: 0.25rem; }
+    .role-meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 0.6rem; }
+    .item { margin-bottom: 1.35rem; }
+    .item:last-child { margin-bottom: 0; }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.4rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
+    .card {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.1rem;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      margin-bottom: 0.5rem;
+    }
+    .card p { font-size: 0.92rem; color: var(--text); margin-bottom: 0.6rem; }
+    .card-links a { font-size: 0.85rem; color: var(--accent); text-decoration: none; margin-right: 0.75rem; }
+    .card-links a:hover { text-decoration: underline; }
+    .skill-row { margin-bottom: 0.65rem; font-size: 0.95rem; }
+    .skill-label { font-weight: 600; color: #f8fafc; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Atharva Khambete</h1>
+      <div class="subtitle">Applied AI &amp; Cloud Security Engineer</div>
+      <div class="meta">Pune, India &bull; B.E. IT @ MMCOE, SPPU (CGPA: 9.5/10, Expected June 2027)</div>
+      <div class="links">
+        <a href="mailto:atharvakhambete1@gmail.com">atharvakhambete1@gmail.com</a>
+        <a href="tel:+917378630025">+91-7378630025</a>
+        <a href="https://www.linkedin.com/in/atharva-khambete-a8326628a" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/ath0905" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </header>
 
-  <p align="center">
-    <img src="https://img.shields.io/badge/SYSTEM-ONLINE-00FFCC?style=for-the-badge&logoColor=black" />
-    <img src="https://img.shields.io/badge/CLASS-NETRUNNER-FF00FF?style=for-the-badge&logoColor=black" />
-    <img src="https://img.shields.io/badge/SECTOR-PUNE_INDIA-00FFCC?style=for-the-badge&logoColor=black" />
-  </p>
-</div>
+    <section id="summary">
+      <h2>Professional Summary</h2>
+      <p>
+        Applied AI and Cloud Engineer specializing in secure ML pipelines, Edge AI deployment, MLOps, and real-time anomaly detection. Experienced in translating ML research into production inference infrastructure on AWS and Kubernetes with security-by-design (TLS 1.3, mTLS, X.509 PKI, AES-256-GCM, least-privilege IAM). Published researcher (IEEE, IJIRT), patent holder (Appl. No. 202521103141), and open-source Python author with 6,450+ PyPI downloads across <code>nato-opt</code>, <code>secure-torch</code>, and <code>leaklint</code>.
+      </p>
+    </section>
 
----
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="item">
+        <h3>Qutrit Innovations Pvt. Ltd. — Cloud and Security Intern</h3>
+        <div class="role-meta">Feb 2026 – Present &bull; Pune, India</div>
+        <ul>
+          <li>Engineered the SchemaMatrix Delta Engine (SMDE) with a stateless, baseline-default architecture, eliminating computational overhead and data-corruption risk from dropped packets in traditional stateful delta encoding.</li>
+          <li>Implemented end-to-end IoT sensor telemetry encryption using AES-256-GCM at rest and TLS 1.3 with X.509 mutual authentication (mTLS) in transit.</li>
+          <li>Deployed lightweight Edge AI models for real-time anomaly detection on streaming sensor data with edge-side preprocessing to reduce cloud transmission overhead.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <h3>Qutrit Innovations Pvt. Ltd. — Research Intern</h3>
+        <div class="role-meta">Aug 2025 – Oct 2025 &bull; Pune, India</div>
+        <ul>
+          <li>Architected edge-to-cloud IoT infrastructure on AWS using security-by-design: least-privilege IAM, network segmentation, and encrypted transport.</li>
+          <li>Reduced non-production AWS compute spend by 50% through EC2 Spot Instances, lifecycle-policy tuning, and resource-utilization monitoring.</li>
+        </ul>
+      </div>
+    </section>
 
-### 💻 // TERMINAL_ACCESS_GRANTED
-> **SYS_LOG:** Forging resilient architectures at the intersection of Distributed Cloud, Edge-Compute, and Cyber-Defense. Currently executing routines as a Cloud and Security Intern, compiling my B.E. in Information Technology at MMCOE (Expected Compile: June 2027). 
+    <section id="projects">
+      <h2>Projects &amp; Publications</h2>
+      <div class="grid">
+        <article class="card">
+          <span class="badge">2nd Place &bull; Ensylon AIOps Challenge 2026</span>
+          <h3>AIOps Correlation &amp; Triage Pipeline</h3>
+          <p>Hexagonal pipeline (Python, FastAPI) ingesting AWS CloudWatch, application logs, and Grafana alerts; redacts PII, correlates incidents via structural evidence, scores severity and confidence separately, gates Claude-drafted tickets via human-in-the-loop review, and exposes data over a read-only MCP server. Validated with 392 fixture-driven tests.</p>
+          <div class="card-links">
+            <a href="https://github.com/ath0905" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </article>
 
-<br>
+        <article class="card">
+          <span class="badge">Patent Published (Appl. No. 202521103141)</span>
+          <h3>NATO: Novel Adaptive Training Optimizer</h3>
+          <p>PyTorch optimizer guiding training toward flat, noise-resilient minima for strong generalization, calibration, and adversarial robustness without Sharpness-Aware Minimization (SAM) overhead. Statistically significant gains (p &lt; 0.001) on CIFAR-10, CIFAR-100, SVHN, and DESI; 3,250+ PyPI downloads.</p>
+          <div class="card-links">
+            <a href="https://pypi.org/project/nato-opt/" target="_blank" rel="noopener">PyPI (nato-opt)</a>
+            <a href="https://pepy.tech/project/nato-opt" target="_blank" rel="noopener">Downloads</a>
+          </div>
+        </article>
 
-### 🎯 // CURRENT_DIRECTIVES
-- 🔭 **CURRENTLY EXECUTING:** Expanding the edge-compute pipeline at Qutrit Innovations.
-- 🌱 **CURRENTLY ASSIMILATING:** Advanced eBPF tracing and deep-reinforcement learning optimization.
-- 🤝 **OPEN TO COLLABORATION:** Cloud-native security architectures, AI runtime defense, and custom storage engines.
-- ⚡ **LOOKING FOR:** High-impact roles in Cloud Architecture, SecOps, or AI Systems Engineering.
+        <article class="card">
+          <span class="badge">IEEE Cloud Summit 2026</span>
+          <h3>Security Feedback Control Architecture (SFCA)</h3>
+          <p>Three-layer Model Predictive Control (MPC) framework enforcing Input-to-State Stability (ISS) in enterprise cloud infrastructure to prevent cascading failures from sequential defensive actions. Achieved a 9–10x reduction in system violations versus baselines.</p>
+          <div class="card-links">
+            <a href="https://ath0905.github.io/SFCA_Demo/" target="_blank" rel="noopener">Live Demo</a>
+          </div>
+        </article>
 
-<br>
+        <article class="card">
+          <span class="badge">IJIRT Publication 2025</span>
+          <h3>Secure-Torch: AI Runtime Trust Gateway</h3>
+          <p>Defense-in-depth trust gateway and Python library preventing arbitrary code execution during unsafe AI model deserialization (such as pickle checkpoints). 2,300+ PyPI downloads.</p>
+          <div class="card-links">
+            <a href="https://pypi.org/project/secure-torch/" target="_blank" rel="noopener">PyPI (secure-torch)</a>
+            <a href="https://pepy.tech/project/secure-torch" target="_blank" rel="noopener">Downloads</a>
+          </div>
+        </article>
 
-### ⚙️ // NEURAL_IMPLANTS [TECH_STACK]
+        <article class="card">
+          <span class="badge">Open-Source Python Library</span>
+          <h3>LeakLint: ML Data Leakage Detection</h3>
+          <p>Framework-agnostic library detecting train/test overlap, temporal and group leakage, target proxies, and preprocessing leakage before training, with GitHub Actions CI/CD integration and SARIF output for PR gates. 900+ PyPI downloads.</p>
+          <div class="card-links">
+            <a href="https://pypi.org/project/leaklint/" target="_blank" rel="noopener">PyPI (leaklint)</a>
+          </div>
+        </article>
+      </div>
+    </section>
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=00FFCC" />
-  <img src="https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=c%2B%2B&logoColor=FF00FF" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=00FFCC" />
-  <img src="https://img.shields.io/badge/Bash-000000?style=for-the-badge&logo=gnu-bash&logoColor=FF00FF" />
-  <br>
-  <img src="https://img.shields.io/badge/AWS-000000?style=for-the-badge&logo=amazon-web-services&logoColor=FF00FF" />
-  <img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=00FFCC" />
-  <img src="https://img.shields.io/badge/Kubernetes-000000?style=for-the-badge&logo=kubernetes&logoColor=FF00FF" />
-  <img src="https://img.shields.io/badge/Terraform-000000?style=for-the-badge&logo=terraform&logoColor=00FFCC" />
-  <br>
-  <img src="https://img.shields.io/badge/PyTorch-000000?style=for-the-badge&logo=pytorch&logoColor=00FFCC" />
-  <img src="https://img.shields.io/badge/TensorFlow-000000?style=for-the-badge&logo=tensorflow&logoColor=FF00FF" />
-  <img src="https://img.shields.io/badge/eBPF-000000?style=for-the-badge&logo=linux&logoColor=00FFCC" />
-  <img src="https://img.shields.io/badge/Network_Security-000000?style=for-the-badge&logo=shield&logoColor=FF00FF" />
-</div>
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="skill-row"><span class="skill-label">Languages:</span> Python, C++, C, Rust, Bash, SQL</div>
+      <div class="skill-row"><span class="skill-label">ML &amp; AI:</span> PyTorch, TensorFlow, Scikit-learn, Deep Learning, Reinforcement Learning, Anomaly Detection, Edge AI, LLM Integration, MLOps</div>
+      <div class="skill-row"><span class="skill-label">Cloud &amp; DevOps:</span> AWS (EC2, IAM, CloudWatch), Docker, Kubernetes, Terraform, CI/CD, GitHub Actions, Linux, Git</div>
+      <div class="skill-row"><span class="skill-label">Security:</span> TLS 1.3, mTLS, X.509 PKI, AES-256-GCM, IAM, Network Segmentation, Model Runtime Security, SARIF</div>
+      <div class="skill-row"><span class="skill-label">Systems &amp; Tools:</span> FastAPI, MCP, eBPF, MQTT, IoT, Grafana, OMNeT++</div>
+    </section>
 
-<br>
-
-### 🏢 // CORPORATE_OPS [EXPERIENCE]
-
-#### `[ > ]` QUTRIT INNOVATIONS | CLOUD & SECURITY INTERN
-* **Overriding Legacy Protocols:** Engineered the SchemaMatrix Delta Engine (SMDE), pivoting to a stateless, baseline-default architecture that neutralizes the data corruption risks of traditional stateful delta encoding.
-* **Optimized Payloads:** Slashed IoT telemetry payloads by **21x** and reduced CPU overhead by **up to 4x** via the SBDBC-TS embedded storage engine, utilizing bitmask-driven sparse storage and native bitwise shifts.
-* **Edge Intelligence:** Deployed lightweight Edge AI algorithms for real-time sensor anomaly detection.
-
-#### `[ > ]` UNDERGRADUATE RESEARCH | RESEARCH INTERN
-* **Grid Architecture:** Designed edge-to-cloud IoT meshes for distributed telemetry.
-* **Resource Optimization:** Cut cloud operational costs by **50%** by exploiting AWS spot instances and highly optimized lifecycle policies.
-
-<br>
-
-### 🛠️ // WEAPONIZED_CONSTRUCTS [CORE_PROJECTS]
-
-| `>_ DIRECTORY` | `// DESCRIPTION_LOG` |
-| :--- | :--- |
-| **`[ NATO ]`** | **Novel Adaptive Training Optimizer.** A patented deep-learning optimizer guiding training toward flat, noise-resilient minima. Outmaneuvers the heavy computational drag of traditional Sharpness-Aware Minimization.<br><br><a href="https://pypi.org/project/nato-opt/"><img src="https://img.shields.io/badge/REGISTRY-PyPI_Link-FF00FF?style=for-the-badge&logo=pypi&logoColor=white" /></a> <a href="https://pepy.tech/project/nato-opt"><img src="https://img.shields.io/pepy/dt/nato-opt?style=for-the-badge&color=00FFCC&label=DOWNLOADS" /></a><br><br>🔽 **EXECUTE_DEPLOYMENT:** <br> `pip install nato-opt` |
-| **`[ SFCA ]`** | **Security Feedback Control Architecture.** A 3-layered Model Predictive Control framework designed to enforce Input-to-State Stability in enterprise grids. Slashes sequential defensive disruption by 9-10x. *(IEEE Cloud Summit 2026)*<br><br><a href="https://ath0905.github.io/SFCA_Demo/"><img src="https://img.shields.io/badge/ACCESS_NODE-LIVE_DEMO-00FFCC?style=for-the-badge&logo=codeforces&logoColor=black" /></a> |
-| **`[ Secure-Torch ]`** | **Defense-in-Depth Trust Gateway.** A Python library engineered to intercept and neutralize arbitrary code execution vulnerabilities during AI model deserialization phases. *(IJIRT Publication)*<br><br><a href="https://pypi.org/project/secure-torch/"><img src="https://img.shields.io/badge/REGISTRY-PyPI_Link-FF00FF?style=for-the-badge&logo=pypi&logoColor=white" /></a> <a href="https://pepy.tech/project/secure-torch"><img src="https://img.shields.io/pepy/dt/secure-torch?style=for-the-badge&color=00FFCC&label=DOWNLOADS" /></a><br><br>🔽 **EXECUTE_DEPLOYMENT:** <br> `pip install secure-torch` |
-| **`[ Lamarr-Turing ]`**| **DRL-Based Adaptive Network Routing.** Reinforcement learning framework engineered to maintain resilient comms and optimize packet delivery during active adversarial network simulations. *(IEEE ICFST 2026)*<br><br><a href="https://lt-graph.vercel.app/"><img src="https://img.shields.io/badge/ACCESS_NODE-LIVE_DEMO-00FFCC?style=for-the-badge&logo=codeforces&logoColor=black" /></a> |
-| **`[ PG-Tensor ]`** | **Hybrid Vector Search Extension.** Custom extension engineered for PostgreSQL to enable high-performance, hybrid vector similarity search directly within the database engine. |
-
-<br>
-
-### 📊 // DATABANK_METRICS
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ath0905&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ath0905&theme=tokyonight&hide_border=true&layout=compact" alt="Top Languages" />
-</div>
-
-<br>
-
-### 📡 // ESTABLISH_SECURE_LINK
-
-<div align="center">
-  <a href="mailto:atharvakhambete1@gmail.com">
-    <img src="https://img.shields.io/badge/COMMLINK_EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=00FFCC" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/atharva-khambete-a8326628a">
-    <img src="https://img.shields.io/badge/NEURO_LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=FF00FF" alt="LinkedIn" />
-  </a>
-</div>
-
----
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ath0905&label=MAINFRAME+ACCESS+COUNT&color=00FFCC&style=for-the-badge" alt="Profile Views" />
-</p>
+    <section id="achievements">
+      <h2>Publications, Patents &amp; Achievements</h2>
+      <ul>
+        <li><strong>IEEE Cloud Summit 2026 (Washington, DC):</strong> Security Feedback Control Architecture (SFCA).</li>
+        <li><strong>IJIRT (2025):</strong> Secure-Torch: Trust Gateway for AI Runtime Security.</li>
+        <li><strong>Patent Published (2025):</strong> NATO: Novel Adaptive Training Optimizer (Appl. No. 202521103141).</li>
+        <li><strong>2nd Place:</strong> Ensylon AIOps Challenge 2026 (Team Mavericks).</li>
+        <li><strong>Open Source:</strong> 6,450+ total PyPI downloads across <code>nato-opt</code>, <code>secure-torch</code>, and <code>leaklint</code>.</li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>
+```[cite: 1, 2]
